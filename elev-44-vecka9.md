@@ -154,3 +154,16 @@ Vi behöver port 443 för systemuppdateringar, men att tillåta trafik till alla
 Ett alternativ är att endast tillåta kända mål. Det ger bättre säkerhet men kräver mer underhåll eftersom Rocky Linux kan använda olika servrar för sina uppdateringar.
 
 Vi behöver därför hitta en balans mellan säkerhet och att systemuppdateringarna fungerar.
+## Slutverifiering – 2026-12-03
+
+| Kontroll | Resultat |
+|---|---|
+| Rsyslog startar automatiskt | Enabled |
+| Rsyslog körs | Active |
+| Senaste serveruppstart | 2026-11-17 15:31:14 |
+| TLS-anslutning på TCP/6514 | Verifierad |
+| Testlogg mottagen i Wazuh | M9-SLUTTEST-elev44 |
+
+Central loggning fungerar fortfarande efter ändringarna
+i brandväggen. Rsyslog är konfigurerad för automatisk
+start. Ingen ny serveromstart genomfördes vid sluttestet.
